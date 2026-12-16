@@ -6,6 +6,9 @@ document.addEventListener('DOMContentLoaded', function() {
     hamburger.addEventListener('click', () => {
       nav.classList.toggle('open');
     });
+    nav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => nav.classList.remove('open'));
+    });
   }
 
   window.addEventListener('scroll', () => {
@@ -24,6 +27,14 @@ document.addEventListener('DOMContentLoaded', function() {
   const form = document.getElementById('kontaktivorm');
   const submitBtn = document.getElementById('submitBtn');
   if (form && submitBtn) {
+    document.querySelectorAll('.service-link[data-service]').forEach(link => {
+      link.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        const option = document.getElementById('service-' + link.dataset.service);
+        if (option) option.selected = true;
+      });
+    });
+
     const submitLabel = submitBtn.textContent;
     const { required, sending, sent, error } = form.dataset;
     submitBtn.addEventListener('click', async () => {

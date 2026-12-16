@@ -92,7 +92,7 @@
     <li><a href="#services">Services</a></li>
     <li><a href="#process">How we work</a></li>
     <li><a href="#faq">FAQ</a></li>
-    <li><a href="#contact" class="nav-cta">Tell us what you need</a></li>
+    <li><a href="#kontaktivorm" class="nav-cta">Get a quote</a></li>
   </ul>
   <div class="nav-actions">
     <div class="language-switch" role="group" aria-label="Language selection">
@@ -110,11 +110,10 @@
 <div class="hero">
   <div class="hero-left">
     <div class="hero-tag">EASA-certified · Available throughout Estonia</div>
-    <h1>A clear view of your site.<br><em>Better-informed decisions.</em></h1>
-    <p class="hero-sub">We help you identify potential heat loss in buildings, spot problem areas in fields and track construction progress. You’ll receive photos, maps and a clear report to help you plan inspections, maintenance and follow-up work.</p>
-    <p class="hero-sub">Tell us what you need, and we’ll help you choose the right drone survey for your site.</p>
+    <h1>Drone surveys<br><em>and mapping</em></h1>
+    <p class="hero-sub">We help you spot potential heat loss in buildings, assess crops and forests, and track construction progress. You’ll receive photos, maps and a clear report.</p>
     <div class="hero-btns">
-      <a href="#contact" class="btn-green">Tell us what you need →</a>
+      <a href="#kontaktivorm" class="btn-green">Get a free quote →</a>
       <a href="#services" class="btn-outline">Explore our services</a>
     </div>
     <div class="hero-stats">
@@ -137,21 +136,21 @@
       <p>Are crops growing unevenly across your field? Multispectral mapping highlights variations and helps pinpoint areas that need a closer look on the ground.</p>
       <p><strong>What you’ll receive.</strong> Vegetation index maps and an overview of problem areas to help your agronomist plan field observations and sampling.</p>
       <p>The maps show where conditions differ. Follow-up checks help establish why.</p>
-      <a href="#contact" class="service-link">Tell us what you need →</a>
+      <a href="#kontaktivorm" class="service-link" data-service="crops">Get a quote →</a>
     </div>
     <div class="service-card">
       <img class="service-icon" src="/assets/icons/mets.svg" width="56" height="56" alt="">
       <h3>Forest condition surveys</h3>
       <p>Need an overview of potential damage, a harvested area or a hard-to-reach part of a forest? A drone survey can map visible changes and identify areas that need closer assessment.</p>
       <p><strong>What you’ll receive.</strong> Photos and a map highlighting areas that need attention, so you can plan site inspections and forestry work.</p>
-      <a href="#contact" class="service-link">Tell us what you need →</a>
+      <a href="#kontaktivorm" class="service-link" data-service="forest">Get a quote →</a>
     </div>
     <div class="service-card">
       <img class="service-icon" src="/assets/icons/katus.svg" width="56" height="56" alt="">
       <h3>Roof and structure inspections</h3>
       <p>Is it difficult to assess a roof, façade or other tall structure from the ground? We use drones to capture detailed photos of hard-to-reach areas.</p>
       <p><strong>What you’ll receive.</strong> Photos linked to their locations and an overview of visible defects to help you plan maintenance or request repair quotes.</p>
-      <a href="#contact" class="service-link">Tell us what you need →</a>
+      <a href="#kontaktivorm" class="service-link" data-service="roof">Get a quote →</a>
     </div>
     <div class="service-card">
       <img class="service-icon" src="/assets/icons/soojus.svg" width="56" height="56" alt="">
@@ -159,21 +158,21 @@
       <p>Are your heating bills high, or does one room stay cold? Thermal imaging helps identify potential heat loss and temperature differences across the building envelope.</p>
       <p><strong>What you’ll receive.</strong> Annotated thermal images and a report explaining the findings, so you can plan further checks and repairs.</p>
       <p>We schedule the survey when weather conditions are suitable.</p>
-      <a href="#contact" class="service-link">Tell us what you need →</a>
+      <a href="#kontaktivorm" class="service-link" data-service="thermal">Get a quote →</a>
     </div>
     <div class="service-card">
       <img class="service-icon" src="/assets/icons/ehitus.svg" width="56" height="56" alt="">
       <h3>Construction progress monitoring</h3>
       <p>Need to stay up to date on construction progress without visiting the site each time? Regular drone flights document progress from consistent viewpoints.</p>
       <p><strong>What you’ll receive.</strong> Dated photos and the comparison materials we agree on, ready to use in project meetings, stakeholder updates and later reviews.</p>
-      <a href="#contact" class="service-link">Tell us what you need →</a>
+      <a href="#kontaktivorm" class="service-link" data-service="construction">Get a quote →</a>
     </div>
     <div class="service-card">
       <img class="service-icon" src="/assets/icons/kaart.svg" width="56" height="56" alt="">
       <h3>Site mapping and volume calculations</h3>
       <p>Need a current base map, a surface model or a measurement of stockpile volumes? We’ll agree on the required accuracy and deliverables, then choose a suitable survey method.</p>
       <p><strong>What you’ll receive.</strong> The agreed orthophoto, surface model or volume calculation, with an explanation of its accuracy so you can use the results in your workflow.</p>
-      <a href="#contact" class="service-link">Tell us what you need →</a>
+      <a href="#kontaktivorm" class="service-link" data-service="mapping">Get a quote →</a>
     </div>
   </div>
 </section>
@@ -279,21 +278,22 @@
         <input type="hidden" name="subject" value="New enquiry | drooniseire.ee">
         <input type="hidden" name="from_name" value="drooniseire.ee">
         <input type="hidden" name="redirect" value="false">
+        <p class="quote-note">Your quote is free, with no obligation to book. We’ll reply within 24 hours.</p>
         <div class="form-row">
           <div class="field"><label>Name *</label><input type="text" name="name" placeholder="Your name" required></div>
           <div class="field"><label>Email *</label><input type="email" name="email" placeholder="you@example.com" required></div>
         </div>
         <div class="field"><label>Phone (optional)</label><input type="tel" name="telefon" placeholder="+372 ..."></div>
         <div class="field">
-          <label>Service</label>
-          <select name="teenus">
+          <label for="service">Service</label>
+          <select id="service" name="teenus">
             <option value="">Select a service…</option>
-            <option>Crop condition mapping</option>
-            <option>Forest condition surveys</option>
-            <option>Roof and structure inspections</option>
-            <option>Building heat loss surveys</option>
-            <option>Construction progress monitoring</option>
-            <option>Site mapping and volume calculations</option>
+            <option id="service-crops">Crop condition mapping</option>
+            <option id="service-forest">Forest condition surveys</option>
+            <option id="service-roof">Roof and structure inspections</option>
+            <option id="service-thermal">Building heat loss surveys</option>
+            <option id="service-construction">Construction progress monitoring</option>
+            <option id="service-mapping">Site mapping and volume calculations</option>
             <option>Other / I’m not sure</option>
           </select>
         </div>
