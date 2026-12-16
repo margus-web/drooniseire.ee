@@ -6,4 +6,13 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
+  <url>
+    <loc>https://drooniseire.ee/en/</loc>
+  </url>
+  <url>
+    <loc>https://drooniseire.ee/privaatsustingimused/</loc>
+  </url>
+  <url>
+    <loc>https://drooniseire.ee/en/privacy-policy/</loc>
+  </url>
 </urlset>
